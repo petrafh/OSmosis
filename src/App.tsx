@@ -4,7 +4,6 @@ import LandingPage from './pages/LandingPage'
 import QuizPage from './pages/QuizPage'
 import ResultsPage from './pages/ResultsPage'
 import type { QuizResult } from './types/quiz'
-import './App.css'
 
 type View = 'landing' | 'quiz' | 'results'
 
@@ -33,7 +32,7 @@ const App = () => {
   }
 
   return (
-    <div className="app-shell">
+    <div className="flex min-h-screen flex-col">
       <AppHeader
         onNavigateHome={handleGoHome}
         onStartQuiz={handleStartQuiz}

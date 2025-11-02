@@ -126,22 +126,24 @@ const QuizPage = ({
 
   if (questionCount === 0) {
     return (
-      <div className="app">
-        <header className="app__header">
-          <div>
-            <p className="app__eyebrow">OSmosis</p>
-            <h1>No questions available</h1>
-            <p className="app__tagline">
-              Add items to the question bank to start a new session.
-            </p>
-          </div>
+      <div className="flex flex-1 flex-col items-center px-4 py-12">
+        <header className="w-full max-w-layout rounded-2xl border border-brand-purple/20 bg-brand-gradient p-8 text-brand-text shadow-brand">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-purple-light">
+            OSmosis
+          </p>
+          <h1 className="mt-4 text-2xl font-semibold text-white sm:text-3xl">
+            No questions available
+          </h1>
+          <p className="mt-3 max-w-xl text-sm text-brand-text/70 sm:text-base">
+            Add items to the question bank to start a new session.
+          </p>
         </header>
       </div>
     )
   }
 
   return (
-    <div className="app">
+    <div className="flex flex-1 flex-col items-center gap-8 px-4 pb-10 pt-8 lg:pt-12">
       <QuizHeader
         correctCount={correctCount}
         answeredCount={answeredCount}
@@ -150,7 +152,7 @@ const QuizPage = ({
         onQuit={onQuit}
       />
 
-      <main className="app__main">
+      <main className="flex w-full max-w-layout flex-1 flex-col items-center">
         {currentQuestion && (
           <QuizCard
             question={currentQuestion}

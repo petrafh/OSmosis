@@ -14,21 +14,25 @@ const ResultSummary = ({
   scorePercent,
 }: ResultSummaryProps) => {
   return (
-    <section className="result-card">
-      <h2>Summary</h2>
-      <p>
-        You answered {correctCount} of {questions.length} questions correctly ({scorePercent}%).
-      </p>
+    <section className="space-y-8 rounded-2xl border border-brand-purple/15 bg-slate-900/85 p-6 text-brand-text shadow-brand sm:p-8">
+      <div>
+        <h2 className="text-2xl font-semibold text-white">Summary</h2>
+        <p className="mt-2 text-sm text-brand-text/70 sm:text-base">
+          You answered {correctCount} of {questions.length} questions correctly ({scorePercent}%).
+        </p>
+      </div>
 
-      <div className="result-card__topics">
-        <h3>Topics to focus on</h3>
-        <ul>
+      <div className="rounded-2xl border border-brand-purple/30 bg-brand-purple/15 p-5">
+        <h3 className="text-lg font-semibold text-white">Topics to focus on</h3>
+        <ul className="mt-4 space-y-3">
           {topicPerformance.map(({ topic, accuracy, correct, total }) => (
             <li
               key={topic}
-              className={accuracy < 1 ? 'needs-work' : 'mastered'}
+              className={`flex items-center justify-between text-sm font-semibold ${
+                accuracy < 1 ? 'text-rose-300' : 'text-emerald-300'
+              }`}
             >
-              <span>{topicLabels[topic]}</span>
+              <span className="text-white/90">{topicLabels[topic]}</span>
               <span>
                 {correct} / {total} correct ({Math.round(accuracy * 100)}%)
               </span>
@@ -37,7 +41,7 @@ const ResultSummary = ({
         </ul>
       </div>
 
-      <ul className="result-card__list">
+      <ul className="space-y-5">
         {questions.map((question, idx) => {
           const answer = answerLog[idx]
           const correctChoice = question.choices.find((choice) => choice.isCorrect)
@@ -48,42 +52,35 @@ const ResultSummary = ({
           return (
             <li key={question.id}>
               <div
-                className={[
-                  'result-card__item',
-                  wasCorrect
-                    ? 'result-card__item--correct'
-                    : 'result-card__item--incorrect',
-                ]
-                  .filter(Boolean)
-                  .join(' ')}
+                className={`flex gap-4 rounded-2xl border border-white/10 bg-slate-900/70 p-5 shadow-inner ${
+                  wasCorrect ? 'border-l-4 border-emerald-400/80' : 'border-l-4 border-rose-400/80'
+                }`}
               >
-                <span className="result-card__number">{idx + 1}.</span>
-                <div>
-                  <p className="result-card__question">{question.prompt}</p>
-                  <p className="result-card__topic">
+                <span className="mt-1 text-sm font-semibold text-brand-purple-light">{idx + 1}.</span>
+                <div className="space-y-2">
+                  <p className="text-sm font-semibold text-white sm:text-base">
+                    {question.prompt}
+                  </p>
+                  <p className="text-xs uppercase tracking-wide text-brand-text/60">
                     Topic: {topicLabels[question.topic]}
                   </p>
                   {hasSelection ? (
-                    <p className="result-card__answer">
+                    <p className="text-sm text-brand-text/80">
                       Your answer:{' '}
                       {question.choices.find(
                         (choice) => choice.id === answer?.selectedChoiceId,
                       )?.text ?? 'Unknown'}
                     </p>
                   ) : (
-                    <p className="result-card__answer result-card__answer--missing">
-                      Unanswered
-                    </p>
+                    <p className="text-sm font-semibold text-rose-300">Unanswered</p>
                   )}
                   {correctChoice && (
-                    <p className="result-card__answer">
+                    <p className="text-sm text-brand-text/80">
                       Correct answer: {correctChoice.text}
                     </p>
                   )}
                   {wasRevealed && (
-                    <p className="result-card__explanation">
-                      {question.explanation}
-                    </p>
+                    <p className="text-sm text-brand-text/70">{question.explanation}</p>
                   )}
                 </div>
               </div>
@@ -91,7 +88,6 @@ const ResultSummary = ({
           )
         })}
       </ul>
-
     </section>
   )
 }

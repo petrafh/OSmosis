@@ -1,5 +1,10 @@
-export const MenuIcon = () => (
+type IconProps = {
+  className?: string
+}
+
+export const MenuIcon = ({ className }: IconProps) => (
   <svg
+    className={className}
     width="24"
     height="24"
     viewBox="0 0 24 24"
