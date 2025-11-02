@@ -1,0 +1,598 @@
+[
+  {
+    "id": "os-function",
+    "prompt": "What best describes the main function of an operating system?",
+    "topic": "introduction",
+    "difficulty": "intro",
+    "explanation": "The operating system manages hardware resources and provides services to user programs.",
+    "choices": [
+      { "id": "os-function-a", "text": "Boot the system and hand over control to user programs", "isCorrect": false },
+      { "id": "os-function-b", "text": "Manage system resources and provide services to user programs", "isCorrect": true },
+      { "id": "os-function-c", "text": "Allow user programs to directly control the CPU", "isCorrect": false },
+      { "id": "os-function-d", "text": "Allow user programs to manage system resources directly", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "reliability",
+    "prompt": "Which of the following is a symptom of poor reliability in an operating system?",
+    "topic": "introduction",
+    "difficulty": "intro",
+    "explanation": "A memory leak in one program that affects others indicates poor reliability and isolation.",
+    "choices": [
+      { "id": "reliability-a", "text": "A fault in the system hardware causes unexpected behaviour", "isCorrect": false },
+      { "id": "reliability-b", "text": "A memory leak in one program causes other programs to stop responding", "isCorrect": true },
+      { "id": "reliability-c", "text": "A bug in a user program causes that program to crash", "isCorrect": false },
+      { "id": "reliability-d", "text": "A temporary network outage delays the application of an OS patch", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "virtualisation",
+    "prompt": "Virtualisation in the context of an operating system is defined as:",
+    "topic": "introduction",
+    "difficulty": "intro",
+    "explanation": "Virtualisation provides the illusion of hardware or resources that may not physically exist.",
+    "choices": [
+      { "id": "virtualisation-a", "text": "A base set of instructions common to all architectures", "isCorrect": false },
+      { "id": "virtualisation-b", "text": "Restricting user programs to unprivileged instructions", "isCorrect": false },
+      { "id": "virtualisation-c", "text": "Providing the illusion of resources that may not be physically present", "isCorrect": true },
+      { "id": "virtualisation-d", "text": "Offering a set of common services to programs", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "app-isolation",
+    "prompt": "Application isolation is important because:",
+    "topic": "introduction",
+    "difficulty": "intro",
+    "explanation": "Isolation ensures that an error in one application doesn’t affect others.",
+    "choices": [
+      { "id": "app-isolation-a", "text": "Only one application can execute at a time", "isCorrect": false },
+      { "id": "app-isolation-b", "text": "Communication between applications is risky and unnecessary", "isCorrect": false },
+      { "id": "app-isolation-c", "text": "An error in one application should not disrupt other applications", "isCorrect": true },
+      { "id": "app-isolation-d", "text": "Limited memory requires limiting communication", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "no-os-needed",
+    "prompt": "In which scenario is it unnecessary to run an operating system?",
+    "topic": "introduction",
+    "difficulty": "intro",
+    "explanation": "Embedded systems with one fixed function often don’t require an OS.",
+    "choices": [
+      { "id": "no-os-needed-a", "text": "A clustered computing infrastructure", "isCorrect": false },
+      { "id": "no-os-needed-b", "text": "A virtual machine under a host OS", "isCorrect": false },
+      { "id": "no-os-needed-c", "text": "An embedded system with a specific task", "isCorrect": true },
+      { "id": "no-os-needed-d", "text": "A batch processing system", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "dual-mode-flag",
+    "prompt": "Dual-mode operation is accomplished by:",
+    "topic": "dual-mode",
+    "difficulty": "intro",
+    "explanation": "A processor flag indicates whether it is running in user mode or kernel mode.",
+    "choices": [
+      { "id": "dual-mode-flag-a", "text": "A flag in the processor indicating mode", "isCorrect": true },
+      { "id": "dual-mode-flag-b", "text": "Dividing memory into user and kernel regions", "isCorrect": false },
+      { "id": "dual-mode-flag-c", "text": "An interpreter checking every instruction", "isCorrect": false },
+      { "id": "dual-mode-flag-d", "text": "Two virtual processors, one for user and one for kernel", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "least-privilege",
+    "prompt": "Which of the following is an example of the principle of least privilege?",
+    "topic": "dual-mode",
+    "difficulty": "intro",
+    "explanation": "GUI code typically runs in user mode, using only necessary privileges.",
+    "choices": [
+      { "id": "least-privilege-a", "text": "A user needs admin rights to close a browser", "isCorrect": false },
+      { "id": "least-privilege-b", "text": "System files writable by all users", "isCorrect": false },
+      { "id": "least-privilege-c", "text": "GUI code is part of the OS but not of the kernel", "isCorrect": true },
+      { "id": "least-privilege-d", "text": "A word processor runs in kernel mode", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "privileged-instruction",
+    "prompt": "An example of a privileged instruction is:",
+    "topic": "dual-mode",
+    "difficulty": "intro",
+    "explanation": "Disabling interrupts can only be done in kernel mode.",
+    "choices": [
+      { "id": "privileged-instruction-a", "text": "Branch", "isCorrect": false },
+      { "id": "privileged-instruction-b", "text": "Load from memory to register", "isCorrect": false },
+      { "id": "privileged-instruction-c", "text": "Add two registers", "isCorrect": false },
+      { "id": "privileged-instruction-d", "text": "Disable interrupts", "isCorrect": true }
+    ]
+  },
+  {
+    "id": "trap-definition",
+    "prompt": "A trap is defined as:",
+    "topic": "mode-transfer",
+    "difficulty": "intro",
+    "explanation": "A trap is a synchronous software interrupt transferring control to the kernel.",
+    "choices": [
+      { "id": "trap-definition-a", "text": "Asynchronous transfer from kernel to user mode", "isCorrect": false },
+      { "id": "trap-definition-b", "text": "Asynchronous transfer from user to kernel mode", "isCorrect": false },
+      { "id": "trap-definition-c", "text": "Synchronous transfer from user to kernel mode", "isCorrect": true },
+      { "id": "trap-definition-d", "text": "Synchronous transfer from kernel to user mode", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "interrupt-definition",
+    "prompt": "An interrupt is defined as:",
+    "topic": "mode-transfer",
+    "difficulty": "intro",
+    "explanation": "An interrupt is an asynchronous signal to the processor indicating an external event.",
+    "choices": [
+      { "id": "interrupt-definition-a", "text": "Hardware event from user instruction", "isCorrect": false },
+      { "id": "interrupt-definition-b", "text": "Asynchronous signal to the kernel about an external event", "isCorrect": false },
+      { "id": "interrupt-definition-c", "text": "Hardware event caused by the exception handler", "isCorrect": false },
+      { "id": "interrupt-definition-d", "text": "Asynchronous signal to the processor that an external event occurred", "isCorrect": true }
+    ]
+  },
+  {
+    "id": "interrupt-except",
+    "prompt": "The CPU is interrupted in all of the following situations except:",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "A normal read from memory completes synchronously and does not generate an interrupt.",
+    "choices": [
+      { "id": "interrupt-except-a", "text": "A device has finished processing a request", "isCorrect": false },
+      { "id": "interrupt-except-b", "text": "A read from memory has finished", "isCorrect": true },
+      { "id": "interrupt-except-c", "text": "A periodic hardware timer resumes the kernel", "isCorrect": false },
+      { "id": "interrupt-except-d", "text": "A DMA transfer has completed", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "interrupts-vs-polling",
+    "prompt": "Interrupts are favourable compared to polling because:",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "Polling wastes CPU cycles waiting for I/O; interrupts let the CPU do other work until an event occurs.",
+    "choices": [
+      { "id": "interrupts-vs-polling-a", "text": "Interrupts are simpler to implement", "isCorrect": false },
+      { "id": "interrupts-vs-polling-b", "text": "Polling wastes CPU cycles", "isCorrect": true },
+      { "id": "interrupts-vs-polling-c", "text": "Interrupts require less hardware", "isCorrect": false },
+      { "id": "interrupts-vs-polling-d", "text": "Polling is strictly synchronous", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "dma-benefit",
+    "prompt": "The main benefit of direct memory access (DMA) compared to programmed I/O is:",
+    "topic": "io",
+    "difficulty": "intro",
+    "explanation": "DMA allows data transfer directly between device and memory without CPU involvement.",
+    "choices": [
+      { "id": "dma-benefit-a", "text": "The CPU does not need to be involved in the transfer", "isCorrect": true },
+      { "id": "dma-benefit-b", "text": "Programmed I/O relies on interrupts to signal finish", "isCorrect": false },
+      { "id": "dma-benefit-c", "text": "DMA requires less hardware", "isCorrect": false },
+      { "id": "dma-benefit-d", "text": "DMA devices do not need access to the memory bus", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "interrupt-vector",
+    "prompt": "The interrupt vector is what kind of data structure?",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "It is a table of pointers to the appropriate interrupt service routines.",
+    "choices": [
+      { "id": "interrupt-vector-a", "text": "A table of pointers to kernel heap locations", "isCorrect": false },
+      { "id": "interrupt-vector-b", "text": "A table of pointers to interrupt handlers", "isCorrect": true },
+      { "id": "interrupt-vector-c", "text": "A pointer to an interrupt stack", "isCorrect": false },
+      { "id": "interrupt-vector-d", "text": "A linked list of process descriptors", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "interrupt-vector-setup",
+    "prompt": "The interrupt vector is set up by:",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "The operating system kernel initialises the interrupt vector during boot.",
+    "choices": [
+      { "id": "interrupt-vector-setup-a", "text": "The operating system kernel", "isCorrect": true },
+      { "id": "interrupt-vector-setup-b", "text": "BIOS", "isCorrect": false },
+      { "id": "interrupt-vector-setup-c", "text": "DMA controller", "isCorrect": false },
+      { "id": "interrupt-vector-setup-d", "text": "The CPU", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "interrupt-disable",
+    "prompt": "One of the first actions taken when an interrupt is received by the CPU is:",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "To prevent nested interrupts during handling, the CPU disables further interrupts.",
+    "choices": [
+      { "id": "interrupt-disable-a", "text": "Interrupts are disabled", "isCorrect": true },
+      { "id": "interrupt-disable-b", "text": "The handler runs on the user stack", "isCorrect": false },
+      { "id": "interrupt-disable-c", "text": "A new interrupt is sent to remind the CPU", "isCorrect": false },
+      { "id": "interrupt-disable-d", "text": "Interrupts are enabled", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "safe-interrupt-handling",
+    "prompt": "All of the following are necessary for safe handling of interrupts except:",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "Interrupt handlers must not execute user program code; doing so would break protection.",
+    "choices": [
+      { "id": "safe-interrupt-handling-a", "text": "Transparent restartable execution", "isCorrect": false },
+      { "id": "safe-interrupt-handling-b", "text": "Limited number of kernel entry points", "isCorrect": false },
+      { "id": "safe-interrupt-handling-c", "text": "Atomic transfer of control", "isCorrect": false },
+      { "id": "safe-interrupt-handling-d", "text": "Interrupt handlers that execute user program code", "isCorrect": true }
+    ]
+  },
+  {
+    "id": "disable-interrupts-scheduler",
+    "prompt": "In which scenario is it also necessary to disable interrupts?",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "The scheduler’s decision must be atomic to avoid race conditions.",
+    "choices": [
+      { "id": "disable-interrupts-scheduler-a", "text": "For memory reads in kernel mode", "isCorrect": false },
+      { "id": "disable-interrupts-scheduler-b", "text": "For memory writes in kernel mode", "isCorrect": false },
+      { "id": "disable-interrupts-scheduler-c", "text": "When the scheduler is determining the next process to run", "isCorrect": true },
+      { "id": "disable-interrupts-scheduler-d", "text": "For user-to-kernel mode transfers", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "interrupt-bottom-half",
+    "prompt": "Which statement is not true regarding the bottom-half of the interrupt handler?",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "Interrupts are typically re-enabled during the bottom half; they don’t need to be disabled.",
+    "choices": [
+      { "id": "interrupt-bottom-half-a", "text": "Interrupts must be disabled while the bottom-half is running", "isCorrect": true },
+      { "id": "interrupt-bottom-half-b", "text": "The bottom-half must be non-blocking", "isCorrect": false },
+      { "id": "interrupt-bottom-half-c", "text": "The bottom-half must not communicate with kernel threads", "isCorrect": false },
+      { "id": "interrupt-bottom-half-d", "text": "The bottom-half must finish quickly", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "interrupt-stack",
+    "prompt": "A separate interrupt stack is required because:",
+    "topic": "interrupts",
+    "difficulty": "intro",
+    "explanation": "User process stacks cannot be trusted or may not have enough space for kernel handlers.",
+    "choices": [
+      { "id": "interrupt-stack-a", "text": "Memory is cheap!", "isCorrect": false },
+      { "id": "interrupt-stack-b", "text": "Handler may require more space than available on user stack", "isCorrect": false },
+      { "id": "interrupt-stack-c", "text": "User stack state cannot be trusted by kernel", "isCorrect": true },
+      { "id": "interrupt-stack-d", "text": "There is only one stack per CPU", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "upcall-definition",
+    "prompt": "An upcall is:",
+    "topic": "signals",
+    "difficulty": "intro",
+    "explanation": "An upcall is a kernel-to-user notification, analogous to a signal.",
+    "choices": [
+      { "id": "upcall-definition-a", "text": "Interprocess communication", "isCorrect": false },
+      { "id": "upcall-definition-b", "text": "A kernel method to notify a user process of an event", "isCorrect": true },
+      { "id": "upcall-definition-c", "text": "A request from a user process to the kernel", "isCorrect": false },
+      { "id": "upcall-definition-d", "text": "A software interrupt", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "mem-hierarchy-goal",
+    "prompt": "The main goal of the memory hierarchy is:",
+    "topic": "memory",
+    "difficulty": "intro",
+    "explanation": "Memory hierarchy provides the illusion of a large, fast memory system by combining multiple levels of storage.",
+    "choices": [
+      { "id": "mem-hierarchy-goal-a", "text": "To provide the illusion that a userspace program owns the CPU", "isCorrect": false },
+      { "id": "mem-hierarchy-goal-b", "text": "To protect the kernel from malicious software", "isCorrect": false },
+      { "id": "mem-hierarchy-goal-c", "text": "To provide data redundancy by storing as much information as possible on the hard disk", "isCorrect": false },
+      { "id": "mem-hierarchy-goal-d", "text": "To provide the illusion to userspace programs of a very large, very fast memory system", "isCorrect": true }
+    ]
+  },
+  {
+    "id": "cache-hit",
+    "prompt": "A cache hit means:",
+    "topic": "cache",
+    "difficulty": "intro",
+    "explanation": "A cache hit occurs when requested data is already in the cache, avoiding a slower main memory access.",
+    "choices": [
+      { "id": "cache-hit-a", "text": "The data for the requested memory address does not reside in the cache", "isCorrect": false },
+      { "id": "cache-hit-b", "text": "The data for the requested memory address resides in the cache", "isCorrect": true },
+      { "id": "cache-hit-c", "text": "There exists an entry in the cache for the requested memory address but it is empty", "isCorrect": false },
+      { "id": "cache-hit-d", "text": "Data for a nearby address exists in the cache", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "temporal-locality",
+    "prompt": "Temporal locality refers to:",
+    "topic": "cache",
+    "difficulty": "intro",
+    "explanation": "Temporal locality means recently accessed addresses are likely to be used again soon.",
+    "choices": [
+      { "id": "temporal-locality-a", "text": "Recently accessed addresses are likely to be used again soon", "isCorrect": true },
+      { "id": "temporal-locality-b", "text": "Addresses nearby recently accessed ones are likely to be accessed soon", "isCorrect": false },
+      { "id": "temporal-locality-c", "text": "Addresses nearby are unlikely to be accessed soon", "isCorrect": false },
+      { "id": "temporal-locality-d", "text": "Recently accessed addresses are unlikely to be used again", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "write-through",
+    "prompt": "A write-through cache is one that:",
+    "topic": "cache",
+    "difficulty": "intro",
+    "explanation": "In a write-through cache, data written to the cache is immediately written to the next lower level (e.g., main memory).",
+    "choices": [
+      { "id": "write-through-a", "text": "Updates to cache are immediately sent onward through the hierarchy", "isCorrect": true },
+      { "id": "write-through-b", "text": "Updates are delayed until eviction", "isCorrect": false },
+      { "id": "write-through-c", "text": "All updates go directly to disk", "isCorrect": false },
+      { "id": "write-through-d", "text": "All updates go directly to main memory only", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "cache-thrashing",
+    "prompt": "Cache thrashing occurs when:",
+    "topic": "cache",
+    "difficulty": "intro",
+    "explanation": "Thrashing occurs when the working set exceeds cache capacity, causing constant evictions and misses.",
+    "choices": [
+      { "id": "cache-thrashing-a", "text": "The cache is too small to hold the working set", "isCorrect": true },
+      { "id": "cache-thrashing-b", "text": "L1 cache is empty but L2 is full", "isCorrect": false },
+      { "id": "cache-thrashing-c", "text": "A processor exception invalidates all cache entries", "isCorrect": false },
+      { "id": "cache-thrashing-d", "text": "A rare sequence of writebacks evicts all data", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "race-condition",
+    "prompt": "A race condition occurs when:",
+    "topic": "synchronisation",
+    "difficulty": "intro",
+    "explanation": "A race condition exists when program behaviour depends on the timing/interleaving of concurrent threads.",
+    "choices": [
+      { "id": "race-condition-a", "text": "A thread begins before another exits", "isCorrect": false },
+      { "id": "race-condition-b", "text": "Behaviour depends on the interleaving of thread operations", "isCorrect": true },
+      { "id": "race-condition-c", "text": "Behaviour is independent of interleaving", "isCorrect": false },
+      { "id": "race-condition-d", "text": "A thread exits before another begins", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "atomic-operation",
+    "prompt": "Which of the following is an example of an atomic operation?",
+    "topic": "synchronisation",
+    "difficulty": "intro",
+    "explanation": "A test-and-set instruction executes indivisibly, ensuring mutual exclusion.",
+    "choices": [
+      { "id": "atomic-operation-a", "text": "Reading a byte from a file", "isCorrect": false },
+      { "id": "atomic-operation-b", "text": "A test-and-set instruction", "isCorrect": true },
+      { "id": "atomic-operation-c", "text": "Load-add-store sequence", "isCorrect": false },
+      { "id": "atomic-operation-d", "text": "Interrupt handler instructions", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "busy-waiting",
+    "prompt": "Busy waiting is:",
+    "topic": "synchronisation",
+    "difficulty": "intro",
+    "explanation": "Busy waiting means a thread repeatedly checks a condition using the CPU, wasting cycles.",
+    "choices": [
+      { "id": "busy-waiting-a", "text": "Using interrupts to be informed when resource is free", "isCorrect": false },
+      { "id": "busy-waiting-b", "text": "Using the CPU to continually check if a resource is free", "isCorrect": true },
+      { "id": "busy-waiting-c", "text": "Never allowing a thread to leave the wait queue", "isCorrect": false },
+      { "id": "busy-waiting-d", "text": "Never allowing a thread to enter the run queue", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "deadlock-condition",
+    "prompt": "Which of the following is NOT a necessary condition for a deadlock?",
+    "topic": "deadlocks",
+    "difficulty": "intro",
+    "explanation": "Preemption breaks deadlock potential; the four necessary conditions are mutual exclusion, hold and wait, no preemption, and circular wait.",
+    "choices": [
+      { "id": "deadlock-condition-a", "text": "Hold while waiting", "isCorrect": false },
+      { "id": "deadlock-condition-b", "text": "Preemption", "isCorrect": true },
+      { "id": "deadlock-condition-c", "text": "Circular waiting", "isCorrect": false },
+      { "id": "deadlock-condition-d", "text": "Limited resources", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "scheduling-fifo",
+    "prompt": "Which of the following statements about FIFO scheduling is correct?",
+    "topic": "scheduling",
+    "difficulty": "intro",
+    "explanation": "FIFO executes jobs in arrival order until completion — it is non-preemptive.",
+    "choices": [
+      { "id": "scheduling-fifo-a", "text": "Jobs are executed until completion in order of increasing job length", "isCorrect": false },
+      { "id": "scheduling-fifo-b", "text": "Jobs are executed until completion in the order they arrive", "isCorrect": true },
+      { "id": "scheduling-fifo-c", "text": "Jobs are executed in small quantums", "isCorrect": false },
+      { "id": "scheduling-fifo-d", "text": "Jobs are executed circularly", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "scheduling-quantum",
+    "prompt": "Increasing the length of the time quantum has which effect on round robin scheduling?",
+    "topic": "scheduling",
+    "difficulty": "intro",
+    "explanation": "Longer time slices reduce context-switch overhead but hurt response time.",
+    "choices": [
+      { "id": "scheduling-quantum-a", "text": "Overhead is decreased", "isCorrect": true },
+      { "id": "scheduling-quantum-b", "text": "Overhead is increased", "isCorrect": false },
+      { "id": "scheduling-quantum-c", "text": "Job length is increased", "isCorrect": false },
+      { "id": "scheduling-quantum-d", "text": "Job length is decreased", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "scheduling-roundrobin",
+    "prompt": "Round robin scheduling performs poorly under which metric?",
+    "topic": "scheduling",
+    "difficulty": "intro",
+    "explanation": "RR can have high average response time due to frequent context switches.",
+    "choices": [
+      { "id": "scheduling-roundrobin-a", "text": "Average response time", "isCorrect": true },
+      { "id": "scheduling-roundrobin-b", "text": "Throughput", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "file-metadata",
+    "prompt": "Which of the following is not an example of file metadata?",
+    "topic": "filesystems",
+    "difficulty": "intro",
+    "explanation": "File metadata describes attributes such as name, owner, timestamps, and permissions — not the file's actual content.",
+    "choices": [
+      { "id": "file-metadata-a", "text": "File content", "isCorrect": true },
+      { "id": "file-metadata-b", "text": "File name", "isCorrect": false },
+      { "id": "file-metadata-c", "text": "File modification time", "isCorrect": false },
+      { "id": "file-metadata-d", "text": "File owner", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "root-path",
+    "prompt": "Which of the following paths correctly specifies the root directory of a Unix file system?",
+    "topic": "filesystems",
+    "difficulty": "intro",
+    "explanation": "In Unix, the root directory is represented by '/'.",
+    "choices": [
+      { "id": "root-path-a", "text": "/home/root", "isCorrect": false },
+      { "id": "root-path-b", "text": "/root", "isCorrect": false },
+      { "id": "root-path-c", "text": "/sys", "isCorrect": false },
+      { "id": "root-path-d", "text": "/", "isCorrect": true }
+    ]
+  },
+  {
+    "id": "absolute-path",
+    "prompt": "An absolute path has which of the following characteristics?",
+    "topic": "filesystems",
+    "difficulty": "intro",
+    "explanation": "Absolute paths start from the root directory ('/').",
+    "choices": [
+      { "id": "absolute-path-a", "text": "The path begins with '/'", "isCorrect": true },
+      { "id": "absolute-path-b", "text": "Must include '../'", "isCorrect": false },
+      { "id": "absolute-path-c", "text": "Must include './'", "isCorrect": false },
+      { "id": "absolute-path-d", "text": "Does not begin with '/'", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "hard-vs-sym-links",
+    "prompt": "Which ONE of the following statements about hard and symbolic links is true?",
+    "topic": "filesystems",
+    "difficulty": "intro",
+    "explanation": "Hard links point to the same inode and must be within the same filesystem. Symbolic links can span filesystems.",
+    "choices": [
+      { "id": "hard-vs-sym-links-a", "text": "Hard links can refer to files or directories", "isCorrect": false },
+      { "id": "hard-vs-sym-links-b", "text": "Hard links are limited to the same filesystem; symbolic links can refer across filesystems", "isCorrect": true },
+      { "id": "hard-vs-sym-links-c", "text": "Creating a hard link adds a new inode", "isCorrect": false },
+      { "id": "hard-vs-sym-links-d", "text": "Hard links cannot be deleted", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "file-descriptor",
+    "prompt": "A file descriptor (or handle) is:",
+    "topic": "io",
+    "difficulty": "intro",
+    "explanation": "A file descriptor is an integer identifier returned by open() or create(), used to reference an open file.",
+    "choices": [
+      { "id": "file-descriptor-a", "text": "A reference identifier from open() or create()", "isCorrect": true },
+      { "id": "file-descriptor-b", "text": "A memory buffer storing file contents", "isCorrect": false },
+      { "id": "file-descriptor-c", "text": "Metadata describing file attributes", "isCorrect": false },
+      { "id": "file-descriptor-d", "text": "A directory entry reference", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "fat-structure",
+    "prompt": "The FAT (file allocation table) filesystem uses which data structure to represent a file?",
+    "topic": "filesystems",
+    "difficulty": "intro",
+    "explanation": "FAT uses a linked list structure to connect clusters belonging to a file.",
+    "choices": [
+      { "id": "fat-structure-a", "text": "Linked list", "isCorrect": true },
+      { "id": "fat-structure-b", "text": "Array", "isCorrect": false },
+      { "id": "fat-structure-c", "text": "FIFO queue", "isCorrect": false },
+      { "id": "fat-structure-d", "text": "Stack", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "ffs-inode-array",
+    "prompt": "The Fast File System (FFS) uses what data structure to store inodes at its highest level?",
+    "topic": "filesystems",
+    "difficulty": "intro",
+    "explanation": "In FFS, inodes are stored in a fixed-size array.",
+    "choices": [
+      { "id": "ffs-inode-array-a", "text": "Inode array", "isCorrect": true },
+      { "id": "ffs-inode-array-b", "text": "Linked list", "isCorrect": false },
+      { "id": "ffs-inode-array-c", "text": "Hash table", "isCorrect": false },
+      { "id": "ffs-inode-array-d", "text": "FIFO queue", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "ntfs-extents",
+    "prompt": "What are the 'extents' used in NTFS?",
+    "topic": "filesystems",
+    "difficulty": "intro",
+    "explanation": "Extents are variable-sized contiguous regions of file data on disk, improving allocation efficiency.",
+    "choices": [
+      { "id": "ntfs-extents-a", "text": "Variable-sized contiguous regions", "isCorrect": true },
+      { "id": "ntfs-extents-b", "text": "Fixed-sized contiguous regions", "isCorrect": false },
+      { "id": "ntfs-extents-c", "text": "Variable-sized non-contiguous regions", "isCorrect": false },
+      { "id": "ntfs-extents-d", "text": "Fixed-sized non-contiguous regions", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "ntfs-mft",
+    "prompt": "What NTFS structure is analogous to the inode table of FFS?",
+    "topic": "filesystems",
+    "difficulty": "intro",
+    "explanation": "NTFS uses the Master File Table (MFT), which stores metadata records similar to inodes in Unix.",
+    "choices": [
+      { "id": "ntfs-mft-a", "text": "MFT (Master File Table)", "isCorrect": true },
+      { "id": "ntfs-mft-b", "text": "EFT (Extent File Table)", "isCorrect": false },
+      { "id": "ntfs-mft-c", "text": "OFT (Ordered File Table)", "isCorrect": false },
+      { "id": "ntfs-mft-d", "text": "MFT (Microsoft File Table)", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "least-privilege",
+    "prompt": "What is not an example of the principle of least privilege?",
+    "topic": "security",
+    "difficulty": "intro",
+    "explanation": "Running server daemons as root violates least privilege, since they have more access than necessary.",
+    "choices": [
+      { "id": "least-privilege-a", "text": "Minimise code in kernel space", "isCorrect": false },
+      { "id": "least-privilege-b", "text": "Run server daemons as root", "isCorrect": true },
+      { "id": "least-privilege-c", "text": "Users have only required permissions", "isCorrect": false },
+      { "id": "least-privilege-d", "text": "Reduce set-UID root programs", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "password-salt",
+    "prompt": "Salting with random data before hashing a password helps against:",
+    "topic": "security",
+    "difficulty": "intro",
+    "explanation": "Salting ensures identical passwords produce different hashes, making precomputed rainbow tables useless.",
+    "choices": [
+      { "id": "password-salt-a", "text": "Rainbow tables", "isCorrect": true },
+      { "id": "password-salt-b", "text": "Weak passwords", "isCorrect": false },
+      { "id": "password-salt-c", "text": "System administrators", "isCorrect": false },
+      { "id": "password-salt-d", "text": "Password reuse", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "symmetric-encryption",
+    "prompt": "Symmetric encryption is not appropriate for which setting?",
+    "topic": "security",
+    "difficulty": "intro",
+    "explanation": "Symmetric encryption requires both parties to share a secret key; if there is no secure way to share it, it’s unsafe.",
+    "choices": [
+      { "id": "symmetric-encryption-a", "text": "When users cannot share the key securely", "isCorrect": true },
+      { "id": "symmetric-encryption-b", "text": "Full disk encryption on a phone", "isCorrect": false },
+      { "id": "symmetric-encryption-c", "text": "Full disk encryption on a laptop", "isCorrect": false },
+      { "id": "symmetric-encryption-d", "text": "Password manager master password", "isCorrect": false }
+    ]
+  },
+  {
+    "id": "tenex-bug",
+    "prompt": "The password bug affecting the early Tenex operating system involved:",
+    "topic": "security",
+    "difficulty": "intro",
+    "explanation": "Tenex’s password check crossed a page boundary, allowing timing-based inference of password characters — a side-channel flaw.",
+    "choices": [
+      { "id": "tenex-bug-a", "text": "A side-channel vulnerability by aligning passwords across page boundaries", "isCorrect": true },
+      { "id": "tenex-bug-b", "text": "Special characters always succeeded", "isCorrect": false },
+      { "id": "tenex-bug-c", "text": "Passwords in plaintext", "isCorrect": false },
+      { "id": "tenex-bug-d", "text": "No protection from brute force", "isCorrect": false }
+    ]
+  }
+]
